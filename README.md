@@ -4,6 +4,8 @@
 [![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-zero%20deps-f7df1e.svg)]()
 [![Live Demo](https://img.shields.io/badge/demo-open%20in%20browser-ff5c00.svg)](https://jam20051017.github.io/collage-studio/)
 
+> **EN:** An Illustrator-style collage layout editor: 6 auto-layout engines, canvas editing with snapping / layers / undo, export PNG / JPEG / PDF.
+
 Illustrator 式的网页拼图 / 排版编辑器：上传多张图片，自动生成铺满且无缝隙的版式，也可以在画布上像矢量软件一样自由编辑，最后导出整图或 PDF。
 
 纯静态、无依赖、无构建步骤，双击 HTML 即可离线使用（`file://` 可用）。
