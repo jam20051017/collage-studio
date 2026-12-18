@@ -1,8 +1,18 @@
 # 拼图台 · Collage Studio
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-2ea44f.svg)](LICENSE)
+[![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-zero%20deps-f7df1e.svg)]()
+[![Live Demo](https://img.shields.io/badge/demo-open%20in%20browser-ff5c00.svg)](https://jam20051017.github.io/collage-studio/)
+
 Illustrator 式的网页拼图 / 排版编辑器：上传多张图片，自动生成铺满且无缝隙的版式，也可以在画布上像矢量软件一样自由编辑，最后导出整图或 PDF。
 
 纯静态、无依赖、无构建步骤，双击 HTML 即可离线使用（`file://` 可用）。
+
+## 在线体验
+
+👉 **https://jam20051017.github.io/collage-studio/**
+
+上传几张图片，点「智能排版」即可看到自动生成的无缝版式。
 
 ## 功能
 
@@ -49,3 +59,12 @@ app.js         对象模型、交互、渲染与导出
 
 - `layout.js` 只负责几何计算，不依赖 DOM，可在 Node 中做单元测试（面积和 / 重叠 / 越界检查）。
 - 自动排版只处理图片对象，文字保持原位。
+
+
+---
+
+## ⭐ 支持这个项目
+
+如果它帮你省下了时间，欢迎点个 **Star**，也欢迎提 Issue 或 PR —— 这能让更多需要它的人看到。
+
+- License: [MIT](./LICENSE)
