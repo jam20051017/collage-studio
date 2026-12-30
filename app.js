@@ -535,6 +535,9 @@
   function selectedObjects() {
     return state.objects.filter(function (o) { return state.sel.indexOf(o.id) >= 0; });
   }
+  function movableSelection() {
+    return selectedObjects().filter(function (o) { return !o.locked; });
+  }
   function isSelected(id) { return state.sel.indexOf(id) >= 0; }
 
   function select(ids, additive) {
@@ -723,7 +726,7 @@
 
       drag = {
         mode: 'move', id: id, start: pt,
-        orig: selectedObjects().map(function (x) { return { id: x.id, x: x.x, y: x.y }; }),
+        orig: movableSelection().map(function (x) { return { id: x.id, x: x.x, y: x.y }; }),
         dirty: false
       };
       bindDrag();
@@ -1007,9 +1010,10 @@
       var step = e.shiftKey ? 10 : 1;
       var dx = e.key === 'ArrowLeft' ? -step : e.key === 'ArrowRight' ? step : 0;
       var dy = e.key === 'ArrowUp' ? -step : e.key === 'ArrowDown' ? step : 0;
-      if (!state.sel.length) return;
+      var movable = movableSelection();
+      if (!movable.length) return;
       commitThrottled();
-      selectedObjects().forEach(function (o) {
+      movable.forEach(function (o) {
         o.x = round2(o.x + dx);
         o.y = round2(o.y + dy);
         syncObject(o);
